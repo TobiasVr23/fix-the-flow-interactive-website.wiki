@@ -8,7 +8,10 @@
 
 ### User test
 Scenario: Je wilt een plant op de website plaatsen.
-Er mist een verstuur knop.
+Feedback: Geen verstuur knop. Meer-weten veranderen naar "hoe werkt het?".
 
-Scenario:
-Je wilt weten waar je een stekje kan ruilen.
+Scenario: Je wilt weten waar je de stekjesbieb kan vinden.
+Feedback: Meer styling op de locatie pagina.
+
+## Issues:
+![Schermopname (45)](https://user-images.githubusercontent.com/112855854/214226631-2a4b03fc-f80a-47fc-b7ae-e9bc7e45cef2.png)
