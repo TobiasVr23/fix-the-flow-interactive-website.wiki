@@ -8,9 +8,11 @@
 
 ### User test
 Scenario: Je wilt een plant op de website plaatsen.
+
 Feedback: Geen verstuur knop. Meer-weten veranderen naar "hoe werkt het?".
 
 Scenario: Je wilt weten waar je de stekjesbieb kan vinden.
+
 Feedback: Meer styling op de locatie pagina.
 
 ## Issues:
